@@ -7,3 +7,13 @@ Compare two RDDs. If they are equal returns None, otherwise returns Some with th
 `2. compare(expected: RDD[T], result: RDD[T]): Option[(T, Int, Int)]`
 
 Compare two RDDs where we do not require the order to be equal. If they are equal returns None, otherwise returns Some with the first mismatch.
+
+### Examples:
+
+```
+val expectedRDD = ...
+val resultRDD = ...
+
+assert(None === RDDComparisons.compare(expectedRDD, resultRDD))
+assert(None === RDDComparisons.compareWithOrder(expectedRDD, resultRDD))
+```
