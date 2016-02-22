@@ -1,6 +1,6 @@
 Welcome to the spark-testing-base wiki!
 
-Project Main Features:
+**Project Main Modules:**
 * [RDD Comparisons](https://github.com/mahmoudhanafy/spark-testing-base/wiki/RDD-Comparisons)
 * [DataFrame SuiteBase](https://github.com/mahmoudhanafy/spark-testing-base/wiki/DataFrame-SuiteBase)
 * Dataset SuiteBase
