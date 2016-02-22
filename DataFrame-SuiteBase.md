@@ -1,0 +1,1 @@
+This module enables you to check if two DataFrames are equal. It also provides easy way to get `SparkContesxt` and `sqlContext`. 
