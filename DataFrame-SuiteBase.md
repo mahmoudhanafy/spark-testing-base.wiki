@@ -34,10 +34,16 @@ Compares if two DataFrames are equal, checks that the schemas are the same. When
 **Example:**
 
 ```
-val sqlCtx = sqlContext
-import sqlCtx.implicits._
+class test extends DataFrameSuiteBase {
+  test("simple test") {
+    val sqlCtx = sqlContext
+    import sqlCtx.implicits._
 
-val input1 = sc.parallelize(List(1.1, 2.2, 3.3)).toDF
-val input2 = sc.parallelize(List(1.2, 2.3, 3.4)).toDF
-
+    val input1 = sc.parallelize(List(1.1, 2.2, 3.3)).toDF
+    val input2 = sc.parallelize(List(1.2, 2.3, 3.4)).toDF
+    
+    approxEqualDataFrames(input1, input2, 0.1) // equal
+    
+  }
+}
 ```
