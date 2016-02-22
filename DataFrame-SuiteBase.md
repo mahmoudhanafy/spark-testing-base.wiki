@@ -4,6 +4,40 @@ This module enables you to check if two DataFrames are equal. It also provides a
 
 There are two main methods:
 
-1. `equalDataFrames(expected: DataFrame, result: DataFrame)` 
+##### 1. `equalDataFrames(expected: DataFrame, result: DataFrame)`
 
-2. `approxEqualDataFrames(expected: DataFrame, result: DataFrame, tol: Double)` 
+Compares if two DataFrames are equal, checks the schema and then if that matches checks if the rows are equal.
+
+**Example:**
+
+```
+class test extends DataFrameSuiteBase {
+  test("simple test") {
+    val sqlCtx = sqlContext
+    import sqlCtx.implicits._
+
+    val input1 = sc.parallelize(List(1, 2, 3)).toDF
+    equalDataFrames(input1, input1) // equal
+
+    val input2 = sc.parallelize(List(4, 5, 6)).toDF
+    intercept[org.scalatest.exceptions.TestFailedException] {
+        equalDataFrames(input1, input2) // not equal
+    }
+  }
+}
+```
+
+##### 2. `approxEqualDataFrames(expected: DataFrame, result: DataFrame, tol: Double)` 
+
+Compares if two DataFrames are equal, checks that the schemas are the same. When comparing inexact fields uses tol. `tol` is the max acceptable tolerance, should be less than 1.
+
+**Example:**
+
+```
+val sqlCtx = sqlContext
+import sqlCtx.implicits._
+
+val input1 = sc.parallelize(List(1.1, 2.2, 3.3)).toDF
+val input2 = sc.parallelize(List(1.2, 2.3, 3.4)).toDF
+
+```
