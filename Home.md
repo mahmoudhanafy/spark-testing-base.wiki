@@ -1,9 +1,8 @@
 Welcome to the spark-testing-base wiki!
 
 Project Main Features:
-* RDD SuiteBase
-* DataFrame SuiteBase
 * RDD Comparisons
+* DataFrame SuiteBase
 * RDD Generator
 * DataFrame Generator
 * Streaming SuiteBase
