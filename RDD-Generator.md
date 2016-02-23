@@ -5,7 +5,7 @@ To Generate RDDs, use the following method:
 
 `genRDD[T: ClassTag](sc: SparkContext, minPartitions: Int = 1)(getGenerator: => Gen[T]): Gen[RDD[T]]`
 
-Generate an RDD of the desired type. Attempt to try different number of partitions so as to catch problems with empty partitions, etc. `minPartitions` defaults to 1, but when generating data too large for a single machine choose a larger value. `getGenerator` used to create the generator. This function will be used to create the generator as many times as required.
+Which Generates an RDD of the desired type. Attempt to try different number of partitions so as to catch problems with empty partitions, etc. `minPartitions` defaults to 1, but when generating data too large for a single machine choose a larger value. `getGenerator` used to create the generator. This function will be used to create the generator as many times as required.
 
 just create a generator for your required RDD type or use generators that is supported by default.
 
