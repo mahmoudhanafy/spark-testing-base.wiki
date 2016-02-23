@@ -1,4 +1,4 @@
-This module enables you to check if two Datasets are equal. It also provides an easy way to get `SparkContesxt` and `sqlContext`.
+`DatasetSuiteBase` enables you to check if two Datasets are equal. It also provides an easy way to get `SparkContesxt` and `sqlContext`.
 
 `SparkContext` and `SqlContext` are initialized before all testcases, So you can access them inside any test case.
 
@@ -39,12 +39,12 @@ class test extends DataFrameSuiteBase {
     val sqlCtx = sqlContext
     import sqlCtx.implicits._
 
-    val input1 = sc.parallelize(List[(Int, Double)]((1, 1.1), (2, 2.2), (3, 3.3))).toDF
-    val input2 = sc.parallelize(List[(Int, Double)]((1, 1.2), (2, 2.3), (3, 3.4))).toDF
-    approxEqualDataFrames(input1, input2, 0.11) // equal
+    val input1 = sc.parallelize(List[(Int, Double)]((1, 1.1), (2, 2.2), (3, 3.3))).toDS
+    val input2 = sc.parallelize(List[(Int, Double)]((1, 1.2), (2, 2.3), (3, 3.4))).toDS
+    approxEqualDatasets(input1, input2, 0.11) // equal
 
     intercept[org.scalatest.exceptions.TestFailedException] {
-      approxEqualDataFrames(input1, input2, 0.05) // not equal
+      approxEqualDatasets(input1, input2, 0.05) // not equal
     }
   }
 }
