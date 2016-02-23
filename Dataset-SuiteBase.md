@@ -6,7 +6,7 @@ There are two main methods:
 
 ##### 1. `equalDatasets[U](expected: Dataset[U], result: Dataset[U])`
 
-Check if two Datasets are equals, Datasets should have the same type. This method could be customized by overriding equals method for the given class type.
+Check if two Datasets are equals, Datasets should have the same type. This method could be customized by overriding `equals` method for the given class type.
 
 **Example:**
 
