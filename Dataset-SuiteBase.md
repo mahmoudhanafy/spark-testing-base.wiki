@@ -34,7 +34,7 @@ Compares if two Datasets are equal, Datasets should have the same type. `tol` is
 **Example:**
 
 ```
-class test extends DataFrameSuiteBase {
+class test extends DatasetSuiteBase {
   test("simple test") {
     val sqlCtx = sqlContext
     import sqlCtx.implicits._
