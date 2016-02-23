@@ -6,5 +6,5 @@ Welcome to the spark-testing-base wiki!
 * [DataFrame SuiteBase](https://github.com/mahmoudhanafy/spark-testing-base/wiki/DataFrame-SuiteBase)
 * [Dataset SuiteBase](https://github.com/mahmoudhanafy/spark-testing-base/wiki/Dataset-SuiteBase)
 * Streaming SuiteBase
-* RDD Generator
+* [RDD Generator](https://github.com/mahmoudhanafy/spark-testing-base/wiki/RDD-Generator)
 * DataFrame Generator
