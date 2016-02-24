@@ -1,4 +1,4 @@
-Instead of initializing `SparkContext` before every to test or per class you can easily get SparkContext by extending `SharedSparkContext`.
+Instead of initializing `SparkContext` before every test case or per class you can easily get your `SparkContext` by extending `SharedSparkContext`.
 
 `SharedSparkContext` initializes `SparkContext` before all test cases and stops this context after all test cases.
 
