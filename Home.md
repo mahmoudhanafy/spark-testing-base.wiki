@@ -7,4 +7,4 @@ Welcome to the spark-testing-base wiki!
 * [Dataset SuiteBase](https://github.com/mahmoudhanafy/spark-testing-base/wiki/Dataset-SuiteBase): Check for dataset equality.
 * Streaming SuiteBase
 * [RDD Generator](https://github.com/mahmoudhanafy/spark-testing-base/wiki/RDD-Generator): Generate arbitrary RDDs.
-* DataFrame Generator
+* [DataFrame Generator](https://github.com/mahmoudhanafy/spark-testing-base/wiki/DataFrame-Generator): Generate arbitrary DataFrames
