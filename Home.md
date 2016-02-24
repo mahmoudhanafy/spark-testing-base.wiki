@@ -6,5 +6,5 @@ Welcome to the spark-testing-base wiki!
 * [DataFrame SuiteBase](https://github.com/mahmoudhanafy/spark-testing-base/wiki/DataFrame-SuiteBase): Check for dataframe equality.
 * [Dataset SuiteBase](https://github.com/mahmoudhanafy/spark-testing-base/wiki/Dataset-SuiteBase): Check for dataset equality.
 * Streaming SuiteBase
-* [RDD Generator](https://github.com/mahmoudhanafy/spark-testing-base/wiki/RDD-Generator)
+* [RDD Generator](https://github.com/mahmoudhanafy/spark-testing-base/wiki/RDD-Generator): Generate arbitrary RDDs
 * DataFrame Generator
