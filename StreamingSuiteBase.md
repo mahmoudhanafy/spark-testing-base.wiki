@@ -1,4 +1,4 @@
-`StreamingSuiteBase` provides basic functionality to run user-defined set of input on user-defined stream operations, and verify the output. `StreamingSuiteBase` simulates the way spark streaming works. It sends the input as batches and apply given operation at every batch and compare the output with expected output.
+`StreamingSuiteBase` simulates the way spark streaming works. It sends the input as batches and apply given operation at every batch and compare the output with expected output.
 
 **Example(Unary operation):**
 ```
