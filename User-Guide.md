@@ -5,7 +5,7 @@ Welcome to the spark-testing-base wiki!
 * [RDD Comparisons](https://github.com/mahmoudhanafy/spark-testing-base/wiki/RDD-Comparisons): Compares two RDDs.
 * [DataFrame SuiteBase](https://github.com/mahmoudhanafy/spark-testing-base/wiki/DataFrame-SuiteBase): Checks for dataframe equality.
 * [Dataset SuiteBase](https://github.com/mahmoudhanafy/spark-testing-base/wiki/Dataset-SuiteBase): Checks for dataset equality.
-* [Streaming SuiteBase](https://github.com/mahmoudhanafy/spark-testing-base/wiki/StreamingSuiteBase).
+* [Streaming SuiteBase](https://github.com/mahmoudhanafy/spark-testing-base/wiki/StreamingSuiteBase): Applies given operation on given input stream and compare with expected output.
 * Streaming ActionBase.
 * [RDD Generator](https://github.com/mahmoudhanafy/spark-testing-base/wiki/RDD-Generator): Generates arbitrary RDDs.
 * [DataFrame Generator](https://github.com/mahmoudhanafy/spark-testing-base/wiki/DataFrame-Generator): Generates arbitrary DataFrames
