@@ -1,7 +1,7 @@
 Welcome to the spark-testing-base wiki!
 
 **Project Main Modules:**
-* [SharedSparkContext](https://github.com/mahmoudhanafy/spark-testing-base/wiki/SharedSparkContext): Initializes `SparkContext` before all test cases.
+* [SharedSparkContext](https://github.com/mahmoudhanafy/spark-testing-base/wiki/SharedSparkContext): Provides `SparkContext` to be used in testing.
 * [RDD Comparisons](https://github.com/mahmoudhanafy/spark-testing-base/wiki/RDD-Comparisons): Compares two RDDs.
 * [DataFrame SuiteBase](https://github.com/mahmoudhanafy/spark-testing-base/wiki/DataFrame-SuiteBase): Checks for dataframe equality.
 * [Dataset SuiteBase](https://github.com/mahmoudhanafy/spark-testing-base/wiki/Dataset-SuiteBase): Checks for dataset equality.
